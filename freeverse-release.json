@@ -1,0 +1,8 @@
+{
+  "github": "nobodyoffc/easyqr-ios",
+  "codes": [
+    { "name": "EasyQRForIOS", "path": ".", "langs": ["Swift"],
+      "desc": "EasyQR for iOS: scan and generate QR codes; long text is split into several QR codes, compatible with EasyQR for Android.",
+      "protocols": [] }
+  ]
+}
