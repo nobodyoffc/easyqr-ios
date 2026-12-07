@@ -3,3 +3,7 @@ xcuserdata/
 *.xcuserstate
 DerivedData/
 build/
+
+# App Review screen recordings
+images/*.mp4
+images/*.MP4
