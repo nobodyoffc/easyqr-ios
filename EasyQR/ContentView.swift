@@ -79,7 +79,10 @@ struct ContentView: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .contentShape(Rectangle())
-        .onTapGesture { editorFocused = false }
+        .onTapGesture {
+            // A tap starts scanning but never stops it; the Scan button toggles.
+            if isScanning { editorFocused = false } else { toggleScanning() }
+        }
         .overlay(alignment: .bottomTrailing) {
             PhotosPicker(selection: $pickerItem, matching: .images) {
                 CircleIcon(systemName: "photo")

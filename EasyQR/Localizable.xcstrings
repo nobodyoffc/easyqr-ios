@@ -279,13 +279,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the Scan button to scan QR code"
+            "value": "Tap here to scan a QR code"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "点击扫描按钮开始扫描二维码。"
+            "value": "点击此处扫描二维码"
           }
         }
       }
